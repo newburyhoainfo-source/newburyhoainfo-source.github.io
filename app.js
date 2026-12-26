@@ -110,7 +110,7 @@
     html += '<form class="search" role="search">' +
       '<label for="search-input">Search topics</label>' +
       '<div class="search-row">' +
-      '<input id="search-input" type="search" autocomplete="off" placeholder="e.g. parking, dues, pool" value="' + esc(q) + '">' +
+      '<input id="search-input" type="search" autocomplete="off" placeholder="e.g. parking, dues, services" value="' + esc(q) + '">' +
       '<button type="button" id="search-clear" hidden>Clear</button></div>' +
       '<p id="search-status" class="search-status" aria-live="polite"></p></form>' +
       '<div id="results"></div>';

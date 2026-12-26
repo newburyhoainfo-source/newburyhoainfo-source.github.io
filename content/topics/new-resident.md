@@ -2,7 +2,7 @@
 title: Welcome to Newbury Pointe
 summary: Essential HOA info, key reminders, and helpful contacts for new residents.
 category: Community
-date: 2026-12-26
+date: 2026-01-01
 ---
 
 ## Welcome to the neighborhood!

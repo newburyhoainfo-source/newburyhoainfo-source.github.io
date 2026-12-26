@@ -7,18 +7,18 @@
     "date": "2026-12-26"
   },
   {
-    "slug": "new-resident",
-    "title": "Welcome to Newbury Pointe",
-    "summary": "Essential HOA info, key reminders, and helpful contacts for new residents.",
-    "category": "Community",
-    "date": "2026-12-26"
-  },
-  {
     "slug": "vehicle-parking",
     "title": "RV, trailer, and commercial vehicle parking",
     "summary": "Rules for campers, trailers, boats, work trucks, and off-road vehicles in Newbury Pointe.",
     "category": "Rules",
-    "date": "2026-12-26"
+    "date": "2026-12-22"
+  },
+  {
+    "slug": "annual-dues-2027",
+    "title": "2027 annual dues and payment options",
+    "summary": "Dues amounts, due dates, and ways to pay for the 2027 budget year.",
+    "category": "Finance",
+    "date": "2026-12-20"
   },
   {
     "slug": "annual-meeting-2027",
@@ -26,13 +26,6 @@
     "summary": "Date, location and agenda for the annual meeting, including the board election.",
     "category": "Meetings",
     "date": "2026-12-12"
-  },
-  {
-    "slug": "annual-dues-2027",
-    "title": "2027 annual dues and payment options",
-    "summary": "Dues amounts, due dates, and ways to pay for the 2027 budget year.",
-    "category": "Finance",
-    "date": "2026-12-10"
   },
   {
     "slug": "winter-parking-snow-removal",
@@ -68,5 +61,12 @@
     "summary": "Who to contact for street lights, water problems, safety hazards, and urgent situations.",
     "category": "Services",
     "date": "2026-08-18"
+  },
+  {
+    "slug": "new-resident",
+    "title": "Welcome to Newbury Pointe",
+    "summary": "Essential HOA info, key reminders, and helpful contacts for new residents.",
+    "category": "Community",
+    "date": "2026-01-01"
   }
 ]

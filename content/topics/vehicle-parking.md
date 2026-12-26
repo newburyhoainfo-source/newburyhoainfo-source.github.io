@@ -2,7 +2,7 @@
 title: RV, trailer, and commercial vehicle parking
 summary: Rules for campers, trailers, boats, work trucks, and off-road vehicles in Newbury Pointe.
 category: Rules
-date: 2026-12-26
+date: 2026-12-22
 ---
 
 Under the recorded covenants, recreational and commercial vehicles may not be kept in open areas in the neighborhood—whether on or off a homeowner's lot.

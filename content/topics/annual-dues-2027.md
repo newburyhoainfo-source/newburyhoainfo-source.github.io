@@ -2,7 +2,7 @@
 title: 2027 annual dues and payment options
 summary: Dues amounts, due dates, and ways to pay for the 2027 budget year.
 category: Finance
-date: 2026-12-10
+date: 2026-12-20
 ---
 
 The board approved the 2027 budget at the 2026 annual meeting. Annual dues are **$185 for non-pond lots** and **$425 for pond lots**. This 3% dues increase over last year helps cover rising vendor costs.
